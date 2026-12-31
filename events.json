@@ -1,0 +1,738 @@
+{
+  "Records": [
+    {
+      "eventID": "demo-001",
+      "eventTime": "2026-12-31T01:00:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "kai"
+      },
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.13",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-002",
+      "eventTime": "2026-12-31T01:09:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "mali"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-003",
+      "eventTime": "2026-12-31T01:18:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "noah"
+      },
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-004",
+      "eventTime": "2026-12-31T01:27:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "nina"
+      },
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-037",
+      "eventTime": "2026-12-31T01:33:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "mali"
+      },
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      }
+    },
+    {
+      "eventID": "demo-038",
+      "eventTime": "2026-12-31T01:35:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "mali"
+      },
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      }
+    },
+    {
+      "eventID": "demo-005",
+      "eventTime": "2026-12-31T01:36:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "kai"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.13",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-039",
+      "eventTime": "2026-12-31T01:36:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "mali"
+      },
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      }
+    },
+    {
+      "eventID": "demo-040",
+      "eventTime": "2026-12-31T01:37:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "mali"
+      },
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      }
+    },
+    {
+      "eventID": "demo-006",
+      "eventTime": "2026-12-31T01:40:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "mali"
+      },
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-007",
+      "eventTime": "2026-12-31T01:49:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "noah"
+      },
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-044",
+      "eventTime": "2026-12-31T01:49:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "mali"
+      },
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": {
+        "ConsoleLogin": "Success"
+      }
+    },
+    {
+      "eventID": "demo-008",
+      "eventTime": "2026-12-31T01:58:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "nina"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-045",
+      "eventTime": "2026-12-31T02:02:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "noah"
+      },
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachUserPolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": {
+        "userName": "nina",
+        "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+      },
+      "responseElements": null,
+      "errorCode": "AccessDenied"
+    },
+    {
+      "eventID": "demo-009",
+      "eventTime": "2026-12-31T02:07:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "kai"
+      },
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.13",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-010",
+      "eventTime": "2026-12-31T02:16:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "mali"
+      },
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-011",
+      "eventTime": "2026-12-31T02:20:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "noah"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-046",
+      "eventTime": "2026-12-31T02:28:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "nina"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "PutBucketAcl",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": {
+        "bucketName": "demo-media",
+        "x-amz-acl": "public-read"
+      },
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-012",
+      "eventTime": "2026-12-31T02:29:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "nina"
+      },
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-013",
+      "eventTime": "2026-12-31T02:38:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "kai"
+      },
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.13",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-014",
+      "eventTime": "2026-12-31T02:47:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "mali"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-015",
+      "eventTime": "2026-12-31T02:56:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "noah"
+      },
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-016",
+      "eventTime": "2026-12-31T03:00:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "nina"
+      },
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-041",
+      "eventTime": "2026-12-31T03:04:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "kai"
+      },
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.13",
+      "requestParameters": null,
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      }
+    },
+    {
+      "eventID": "demo-042",
+      "eventTime": "2026-12-31T03:05:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "kai"
+      },
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.13",
+      "requestParameters": null,
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      }
+    },
+    {
+      "eventID": "demo-043",
+      "eventTime": "2026-12-31T03:07:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "kai"
+      },
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.13",
+      "requestParameters": null,
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      }
+    },
+    {
+      "eventID": "demo-017",
+      "eventTime": "2026-12-31T03:09:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "kai"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.13",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-018",
+      "eventTime": "2026-12-31T03:18:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "mali"
+      },
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-019",
+      "eventTime": "2026-12-31T03:27:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "noah"
+      },
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-020",
+      "eventTime": "2026-12-31T03:36:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "nina"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-021",
+      "eventTime": "2026-12-31T03:40:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "kai"
+      },
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.13",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-022",
+      "eventTime": "2026-12-31T03:49:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "mali"
+      },
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-047",
+      "eventTime": "2026-12-31T03:49:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "noah"
+      },
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachUserPolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": {
+        "userName": "kai",
+        "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+      },
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-023",
+      "eventTime": "2026-12-31T03:58:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "noah"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-024",
+      "eventTime": "2026-12-31T04:07:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "nina"
+      },
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-025",
+      "eventTime": "2026-12-31T04:16:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "kai"
+      },
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.13",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-026",
+      "eventTime": "2026-12-31T04:20:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "mali"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-027",
+      "eventTime": "2026-12-31T04:29:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "noah"
+      },
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-048",
+      "eventTime": "2026-12-31T04:32:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "kai"
+      },
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.13",
+      "requestParameters": null,
+      "responseElements": {
+        "ConsoleLogin": "Success"
+      }
+    },
+    {
+      "eventID": "demo-028",
+      "eventTime": "2026-12-31T04:38:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "nina"
+      },
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-029",
+      "eventTime": "2026-12-31T04:47:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "kai"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.13",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-049",
+      "eventTime": "2026-12-31T04:55:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "mali"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "PutBucketAcl",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": {
+        "bucketName": "demo-reports",
+        "x-amz-acl": "public-read-write"
+      },
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-030",
+      "eventTime": "2026-12-31T04:56:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "mali"
+      },
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-031",
+      "eventTime": "2026-12-31T05:00:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "noah"
+      },
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-032",
+      "eventTime": "2026-12-31T05:09:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "nina"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-033",
+      "eventTime": "2026-12-31T05:18:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "kai"
+      },
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.13",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-034",
+      "eventTime": "2026-12-31T05:27:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "mali"
+      },
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-050",
+      "eventTime": "2026-12-31T05:31:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "nina"
+      },
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachUserPolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": {
+        "userName": "mali",
+        "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+      },
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-035",
+      "eventTime": "2026-12-31T05:36:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "noah"
+      },
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    },
+    {
+      "eventID": "demo-036",
+      "eventTime": "2026-12-31T05:40:00+00:00",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "nina"
+      },
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "requestParameters": null,
+      "responseElements": null
+    }
+  ]
+}
